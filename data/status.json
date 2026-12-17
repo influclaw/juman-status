@@ -1,23 +1,18 @@
 {
- "updated": "2026-12-17T03:30:34+00:00",
+ "updated": "2026-12-17T03:35:32+00:00",
  "services": {
   "jellyfin": {
    "name": "Jellyfin",
    "url": "https://ver.juman.ch/",
    "up": false,
-   "code": 523,
+   "code": null,
    "ms": null,
-   "error": "HTTP 523",
+   "error": "TimeoutError",
    "since": "2026-12-17T03:05:32+00:00",
    "checks": 2016,
-   "uptime_pct": 99.01,
+   "uptime_pct": 98.96,
    "avg_ms": 658,
    "history": [
-    {
-     "t": "2026-12-09T23:55:53+00:00",
-     "u": 1,
-     "ms": 691
-    },
     {
      "t": "2026-12-10T00:00:52+00:00",
      "u": 1,
@@ -10092,6 +10087,11 @@
      "t": "2026-12-17T03:30:34+00:00",
      "u": 0,
      "ms": null
+    },
+    {
+     "t": "2026-12-17T03:35:32+00:00",
+     "u": 0,
+     "ms": null
     }
    ],
    "incidents": [
@@ -10141,20 +10141,15 @@
   "plex": {
    "name": "Plex",
    "url": "https://plex.juman.ch/",
-   "up": false,
-   "code": 521,
-   "ms": null,
-   "error": "HTTP 523",
-   "since": "2026-12-17T03:00:33+00:00",
+   "up": true,
+   "code": 200,
+   "ms": 588,
+   "error": null,
+   "since": "2026-12-17T03:35:32+00:00",
    "checks": 2016,
    "uptime_pct": 98.96,
-   "avg_ms": 718,
+   "avg_ms": 716,
    "history": [
-    {
-     "t": "2026-12-09T23:55:53+00:00",
-     "u": 1,
-     "ms": 691
-    },
     {
      "t": "2026-12-10T00:00:52+00:00",
      "u": 1,
@@ -20229,6 +20224,11 @@
      "t": "2026-12-17T03:30:34+00:00",
      "u": 0,
      "ms": null
+    },
+    {
+     "t": "2026-12-17T03:35:32+00:00",
+     "u": 1,
+     "ms": 588
     }
    ],
    "incidents": [
@@ -20270,14 +20270,15 @@
     },
     {
      "start": "2026-12-17T03:00:33+00:00",
-     "end": null,
-     "error": "HTTP 502"
+     "end": "2026-12-17T03:35:32+00:00",
+     "error": "HTTP 502",
+     "seconds": 2099
     }
    ]
   }
  },
  "blocking": {
-  "checked_at": "2026-12-17T03:30:38+00:00",
+  "checked_at": "2026-12-17T03:35:36+00:00",
   "ok": true,
   "isps_checked": 5,
   "our_ips": [
